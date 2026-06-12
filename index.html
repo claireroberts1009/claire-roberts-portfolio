@@ -1,0 +1,106 @@
+// ============================================================
+// PROJETS — modifier ce fichier pour ajouter/supprimer des projets
+// ============================================================
+
+export const projects = [
+  {
+    id: "print-design",
+    title: "Print Design",
+    year: "2021–2026",
+    type: "Posters",
+    description:
+      "During my academic years, I created and printed posters ranging from festivals to planetariums, exploring a wide spectrum of themes and moving through different graphic styles along the way.",
+    details:
+      "I learned silkscreen printing as part of my master's degree studies — a hands-on technique that brought a new tactile dimension to my practice. Each poster in this series is entirely hand-printed, making every copy a unique trace of the making process.",
+    // Images : chemin depuis /public/assets/ ou URL externe
+    coverImage: "/assets/Artboard_1_1772721240871-DlwH9wNe.png",
+    gallery: [
+      "/assets/Artboard_1_1772721240871-DlwH9wNe.png",
+      "/assets/Artboard_2_1772721245518-Cj4mgUj3.png",
+      "/assets/Artboard_3_1772721255507-DeidoIBm.png",
+      "/assets/Artboard_4_1772721255507-5G3edDs7.png",
+      "/assets/Artboard_5_1772721255507-CNoVzLpx.png",
+      "/assets/Artboard_6_1772721264587-CacwA_vC.png",
+    ],
+    // Couleurs de la page projet
+    colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  },
+  {
+    id: "social-media",
+    title: "Social Media Content",
+    year: "2023–2024",
+    type: "Digital Assets",
+    description:
+      "Immersive, dynamic visual systems engineered for digital platforms — bold, colorful carousels that pulse with energy and movement.",
+    details:
+      "Bringing brand identities to life through Instagram carousels, Stories, and TikToks — for personal projects and professional clients alike.",
+    coverImage: "https://images.unsplash.com/photo-1611162617474-5b21e879e113?auto=format&fit=crop&q=80&w=1000",
+    gallery: [],
+    colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  },
+  {
+    id: "campaign",
+    title: "Campaign Design",
+    year: "2023–2025",
+    type: "Creative Intern",
+    description:
+      "Large-scale campaign identities developed for urban environments, focusing on bold visibility and clear hierarchy.",
+    details:
+      "These projects were carried out during my time at two London-based studios, where I contributed primarily to campaign development through mockups and visual presentations.",
+    coverImage: "/assets/campaign/asset_1.jpg",
+    gallery: [
+      "/assets/campaign/asset_1.jpg",
+      "/assets/campaign/asset_2.jpg",
+      "/assets/campaign/asset_3.jpg",
+      "/assets/campaign/asset_4.jpg",
+      "/assets/campaign/asset_5.jpg",
+      "/assets/campaign/asset_6.jpg",
+    ],
+    colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  },
+  {
+    id: "brand-identity",
+    title: "Brand Identity",
+    year: "2024",
+    type: "Visual System",
+    description:
+      "Comprehensive visual identities that grow with the brand. From minimalist logomarks to complex layout systems.",
+    details:
+      "Building identities that are rooted in research and Swiss design principles. The focus is on longevity, scalability, and distinct visual character.",
+    coverImage: "/assets/Illustration_Sans_Titre_1772551536885-ByXTmQYI.png",
+    gallery: [],
+    colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  },
+  {
+    id: "editorial",
+    title: "Editorial Design",
+    year: "2025",
+    type: "Books",
+    description:
+      "Thoughtful layout design for independent magazines and art publications, focusing on typographic rhythm.",
+    details:
+      "A collection of publication designs where the grid is both a guide and a playground. Special attention is paid to the relationship between image, text, and white space.",
+    coverImage: "/assets/Horizontal_Book_Mockup_3-removebg-preview_1772735897101-C6yFiiWx.png",
+    gallery: [],
+    colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  },
+
+  // ============================================================
+  // AJOUTER UN NOUVEAU PROJET : copier le bloc ci-dessous,
+  // décommenter et remplir les champs.
+  // ============================================================
+  // {
+  //   id: "mon-nouveau-projet",          // URL slug (pas d'espaces)
+  //   title: "Mon Nouveau Projet",
+  //   year: "2025",
+  //   type: "Type de projet",
+  //   description: "Courte description visible dans la liste.",
+  //   details: "Texte long dans la page projet.",
+  //   coverImage: "/assets/mon-image.jpg",  // ou URL externe
+  //   gallery: [
+  //     "/assets/image-1.jpg",
+  //     "/assets/image-2.jpg",
+  //   ],
+  //   colors: { bg: "#FBF9F1", text: "#0800ff", border: "rgba(8,0,255,0.2)" },
+  // },
+];
